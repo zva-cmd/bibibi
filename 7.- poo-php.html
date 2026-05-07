@@ -1,0 +1,448 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
+<head>
+<!-- 2026-04-07 mar 09:16 -->
+<meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>&lrm;</title>
+<meta name="author" content="jreynoso" />
+<meta name="generator" content="Org Mode" />
+<style type="text/css">
+  #content { max-width: 60em; margin: auto; }
+  .title  { text-align: center;
+             margin-bottom: .2em; }
+  .subtitle { text-align: center;
+              font-size: medium;
+              font-weight: bold;
+              margin-top:0; }
+  .todo   { font-family: monospace; color: red; }
+  .done   { font-family: monospace; color: green; }
+  .priority { font-family: monospace; color: orange; }
+  .tag    { background-color: #eee; font-family: monospace;
+            padding: 2px; font-size: 80%; font-weight: normal; }
+  .timestamp { color: #bebebe; }
+  .timestamp-kwd { color: #5f9ea0; }
+  .org-right  { margin-left: auto; margin-right: 0px;  text-align: right; }
+  .org-left   { margin-left: 0px;  margin-right: auto; text-align: left; }
+  .org-center { margin-left: auto; margin-right: auto; text-align: center; }
+  .underline { text-decoration: underline; }
+  #postamble p, #preamble p { font-size: 90%; margin: .2em; }
+  p.verse { margin-left: 3%; }
+  pre {
+    border: 1px solid #e6e6e6;
+    border-radius: 3px;
+    background-color: #f2f2f2;
+    padding: 8pt;
+    font-family: monospace;
+    overflow: auto;
+    margin: 1.2em;
+  }
+  pre.src {
+    position: relative;
+    overflow: auto;
+  }
+  pre.src:before {
+    display: none;
+    position: absolute;
+    top: -8px;
+    right: 12px;
+    padding: 3px;
+    color: #555;
+    background-color: #f2f2f299;
+  }
+  pre.src:hover:before { display: inline; margin-top: 14px;}
+  /* Languages per Org manual */
+  pre.src-asymptote:before { content: 'Asymptote'; }
+  pre.src-awk:before { content: 'Awk'; }
+  pre.src-authinfo::before { content: 'Authinfo'; }
+  pre.src-C:before { content: 'C'; }
+  /* pre.src-C++ doesn't work in CSS */
+  pre.src-clojure:before { content: 'Clojure'; }
+  pre.src-css:before { content: 'CSS'; }
+  pre.src-D:before { content: 'D'; }
+  pre.src-ditaa:before { content: 'ditaa'; }
+  pre.src-dot:before { content: 'Graphviz'; }
+  pre.src-calc:before { content: 'Emacs Calc'; }
+  pre.src-emacs-lisp:before { content: 'Emacs Lisp'; }
+  pre.src-fortran:before { content: 'Fortran'; }
+  pre.src-gnuplot:before { content: 'gnuplot'; }
+  pre.src-haskell:before { content: 'Haskell'; }
+  pre.src-hledger:before { content: 'hledger'; }
+  pre.src-java:before { content: 'Java'; }
+  pre.src-js:before { content: 'Javascript'; }
+  pre.src-latex:before { content: 'LaTeX'; }
+  pre.src-ledger:before { content: 'Ledger'; }
+  pre.src-lisp:before { content: 'Lisp'; }
+  pre.src-lilypond:before { content: 'Lilypond'; }
+  pre.src-lua:before { content: 'Lua'; }
+  pre.src-matlab:before { content: 'MATLAB'; }
+  pre.src-mscgen:before { content: 'Mscgen'; }
+  pre.src-ocaml:before { content: 'Objective Caml'; }
+  pre.src-octave:before { content: 'Octave'; }
+  pre.src-org:before { content: 'Org mode'; }
+  pre.src-oz:before { content: 'OZ'; }
+  pre.src-plantuml:before { content: 'Plantuml'; }
+  pre.src-processing:before { content: 'Processing.js'; }
+  pre.src-python:before { content: 'Python'; }
+  pre.src-R:before { content: 'R'; }
+  pre.src-ruby:before { content: 'Ruby'; }
+  pre.src-sass:before { content: 'Sass'; }
+  pre.src-scheme:before { content: 'Scheme'; }
+  pre.src-screen:before { content: 'Gnu Screen'; }
+  pre.src-sed:before { content: 'Sed'; }
+  pre.src-sh:before { content: 'shell'; }
+  pre.src-sql:before { content: 'SQL'; }
+  pre.src-sqlite:before { content: 'SQLite'; }
+  /* additional languages in org.el's org-babel-load-languages alist */
+  pre.src-forth:before { content: 'Forth'; }
+  pre.src-io:before { content: 'IO'; }
+  pre.src-J:before { content: 'J'; }
+  pre.src-makefile:before { content: 'Makefile'; }
+  pre.src-maxima:before { content: 'Maxima'; }
+  pre.src-perl:before { content: 'Perl'; }
+  pre.src-picolisp:before { content: 'Pico Lisp'; }
+  pre.src-scala:before { content: 'Scala'; }
+  pre.src-shell:before { content: 'Shell Script'; }
+  pre.src-ebnf2ps:before { content: 'ebfn2ps'; }
+  /* additional language identifiers per "defun org-babel-execute"
+       in ob-*.el */
+  pre.src-cpp:before  { content: 'C++'; }
+  pre.src-abc:before  { content: 'ABC'; }
+  pre.src-coq:before  { content: 'Coq'; }
+  pre.src-groovy:before  { content: 'Groovy'; }
+  /* additional language identifiers from org-babel-shell-names in
+     ob-shell.el: ob-shell is the only babel language using a lambda to put
+     the execution function name together. */
+  pre.src-bash:before  { content: 'bash'; }
+  pre.src-csh:before  { content: 'csh'; }
+  pre.src-ash:before  { content: 'ash'; }
+  pre.src-dash:before  { content: 'dash'; }
+  pre.src-ksh:before  { content: 'ksh'; }
+  pre.src-mksh:before  { content: 'mksh'; }
+  pre.src-posh:before  { content: 'posh'; }
+  /* Additional Emacs modes also supported by the LaTeX listings package */
+  pre.src-ada:before { content: 'Ada'; }
+  pre.src-asm:before { content: 'Assembler'; }
+  pre.src-caml:before { content: 'Caml'; }
+  pre.src-delphi:before { content: 'Delphi'; }
+  pre.src-html:before { content: 'HTML'; }
+  pre.src-idl:before { content: 'IDL'; }
+  pre.src-mercury:before { content: 'Mercury'; }
+  pre.src-metapost:before { content: 'MetaPost'; }
+  pre.src-modula-2:before { content: 'Modula-2'; }
+  pre.src-pascal:before { content: 'Pascal'; }
+  pre.src-ps:before { content: 'PostScript'; }
+  pre.src-prolog:before { content: 'Prolog'; }
+  pre.src-simula:before { content: 'Simula'; }
+  pre.src-tcl:before { content: 'tcl'; }
+  pre.src-tex:before { content: 'TeX'; }
+  pre.src-plain-tex:before { content: 'Plain TeX'; }
+  pre.src-verilog:before { content: 'Verilog'; }
+  pre.src-vhdl:before { content: 'VHDL'; }
+  pre.src-xml:before { content: 'XML'; }
+  pre.src-nxml:before { content: 'XML'; }
+  /* add a generic configuration mode; LaTeX export needs an additional
+     (add-to-list 'org-latex-listings-langs '(conf " ")) in .emacs */
+  pre.src-conf:before { content: 'Configuration File'; }
+
+  table { border-collapse:collapse; }
+  caption.t-above { caption-side: top; }
+  caption.t-bottom { caption-side: bottom; }
+  td, th { vertical-align:top;  }
+  th.org-right  { text-align: center;  }
+  th.org-left   { text-align: center;   }
+  th.org-center { text-align: center; }
+  td.org-right  { text-align: right;  }
+  td.org-left   { text-align: left;   }
+  td.org-center { text-align: center; }
+  dt { font-weight: bold; }
+  .footpara { display: inline; }
+  .footdef  { margin-bottom: 1em; }
+  .figure { padding: 1em; }
+  .figure p { text-align: center; }
+  .equation-container {
+    display: table;
+    text-align: center;
+    width: 100%;
+  }
+  .equation {
+    vertical-align: middle;
+  }
+  .equation-label {
+    display: table-cell;
+    text-align: right;
+    vertical-align: middle;
+  }
+  .inlinetask {
+    padding: 10px;
+    border: 2px solid gray;
+    margin: 10px;
+    background: #ffffcc;
+  }
+  #org-div-home-and-up
+   { text-align: right; font-size: 70%; white-space: nowrap; }
+  textarea { overflow-x: auto; }
+  .linenr { font-size: smaller }
+  .code-highlighted { background-color: #ffff00; }
+  .org-info-js_info-navigation { border-style: none; }
+  #org-info-js_console-label
+    { font-size: 10px; font-weight: bold; white-space: nowrap; }
+  .org-info-js_search-highlight
+    { background-color: #ffff00; color: #000000; font-weight: bold; }
+  .org-svg { }
+</style>
+</head>
+<body>
+<div id="content" class="content">
+<div id="table-of-contents" role="doc-toc">
+<h2>Table of Contents</h2>
+<div id="text-table-of-contents" role="doc-toc">
+<ul>
+<li><a href="#org32dd59d">1. Programación orientada a objetos en PHP</a></li>
+<li><a href="#org647d57a">2. Conceptos</a></li>
+<li><a href="#orgee7d637">3. Definir una clase</a>
+<ul>
+<li><a href="#orgc9794d0">3.1. Nombre de las clases</a></li>
+</ul>
+</li>
+<li><a href="#org00ef42a">4. La función construct</a></li>
+<li><a href="#org0140f39">5. Operador de Acceso a Objetos  -&gt;</a></li>
+<li><a href="#org1d2a4fe">6. El uso de $this-&gt;</a></li>
+<li><a href="#org2a16cf8">7. Ejemplo completo</a></li>
+</ul>
+</div>
+</div>
+<div id="outline-container-org32dd59d" class="outline-2">
+<h2 id="org32dd59d"><span class="section-number-2">1.</span> Programación orientada a objetos en PHP</h2>
+<div class="outline-text-2" id="text-1">
+<p>
+En PHP, OOP significa Programación Orientada a Objetos.
+</p>
+
+<p>
+La programación orientada a objetos en PHP consiste en organizar
+el código en clases y objetos que tienen propiedades y métodos.
+</p>
+</div>
+</div>
+<div id="outline-container-org647d57a" class="outline-2">
+<h2 id="org647d57a"><span class="section-number-2">2.</span> Conceptos</h2>
+<div class="outline-text-2" id="text-2">
+<ul class="org-ul">
+<li>Clases y objetos : una clase es una plantilla para objetos, y
+un objeto es una instancia individual de una clase.</li>
+
+<li>Encapsulación : permite a los desarrolladores controlar el
+acceso al estado interno de un objeto mediante modificadores de
+acceso (público, protegido, privado).</li>
+
+<li>Herencia : permite que una nueva clase herede propiedades y
+métodos de una clase existente.</li>
+
+<li>Abstracción : una clase que no puede instanciarse por sí misma
+y que se utiliza como modelo para otras clases.</li>
+
+<li>Interfaces : define un conjunto de métodos que las clases que
+implementan deben cumplir.</li>
+</ul>
+</div>
+</div>
+<div id="outline-container-orgee7d637" class="outline-2">
+<h2 id="orgee7d637"><span class="section-number-2">3.</span> Definir una clase</h2>
+<div class="outline-text-2" id="text-3">
+<div class="org-src-container">
+<pre class="src src-php">&lt;?php
+class TuPrimeraClase {
+//
+}
+?&gt;
+</pre>
+</div>
+</div>
+<div id="outline-container-orgc9794d0" class="outline-3">
+<h3 id="orgc9794d0"><span class="section-number-3">3.1.</span> Nombre de las clases</h3>
+<div class="outline-text-3" id="text-3-1">
+<p>
+Clases: PascalCase
+</p>
+
+<p>
+La primera letra de cada palabra debe ir en mayúscula.
+</p>
+
+<ul class="org-ul">
+<li>Correcto: class UsuarioAdmin, class CarritoCompras, class Factura.</li>
+
+<li>Incorrecto: class usuarioAdmin (camelCase), class factura<sub>usuario</sub> (snake<sub>case</sub>).</li>
+</ul>
+</div>
+</div>
+</div>
+<div id="outline-container-org00ef42a" class="outline-2">
+<h2 id="org00ef42a"><span class="section-number-2">4.</span> La función construct</h2>
+<div class="outline-text-2" id="text-4">
+<p>
+La función PHP _<sub>construct</sub>()es un método especial dentro de una clase que se
+llama automáticamente cada vez que se crea un nuevo objeto a partir de una
+clase (con la palabra clave) new
+</p>
+<div class="org-src-container">
+<pre class="src src-php">&lt;?php
+
+// Definición de la clase llamada Coche
+class Coche {
+
+  // Definición de los atributos o propiedades
+  public $color;
+
+  // Método contructor
+  function __construct($color) {
+    $this-&gt;color = $color;
+  }
+
+
+}
+?&gt; 
+</pre>
+</div>
+</div>
+</div>
+<div id="outline-container-org0140f39" class="outline-2">
+<h2 id="org0140f39"><span class="section-number-2">5.</span> Operador de Acceso a Objetos  -&gt;</h2>
+<div class="outline-text-2" id="text-5">
+<p>
+En PHP, la flecha -&gt; es el Operador de Acceso a Objetos. Se utiliza para
+acceder a las propiedades (variables) y métodos (funciones) de un objeto
+específico.
+</p>
+
+<p>
+Piénsalo como la forma de decirle a PHP: "De este objeto, quiero usar
+este atributo o realizar esta acción".
+</p>
+
+<div class="org-src-container">
+<pre class="src src-php">&lt;?php
+class Coche {
+   public $color;
+   public $marca;
+  // Método contructor
+  function __construct($marca, $color) {
+    $this-&gt;marca = $marca;
+    $this-&gt;color = $color;
+  }
+
+    public function arrancar() {
+        return "El coche ha arrancado.";
+    }
+    public function ver_detalles(){
+    echo "La marca del coche es: " . $this-&gt;marca . "&lt;br&gt;";
+    echo "El color del coche es: " . $this-&gt;color . "&lt;br&gt;";
+    }
+}
+
+$miCoche = new Coche("Ford","Rojo");
+
+// Usando -&gt; para llamar a un método
+echo $miCoche-&gt;ver_detalles();
+echo "&lt;hr&gt;";
+
+// Usando -&gt; para leer una propiedad
+echo "El Color del coche es:" . $miCoche-&gt;color ."&lt;br&gt;";
+
+// Usado -&gt; para asignar valor a un atributo  
+$miCoche-&gt;color = "Azul";
+echo "El Color del coche es:" . $miCoche-&gt;color ."&lt;br&gt;";
+
+echo "&lt;hr&gt;";
+// Usando -&gt; para llamar a un método
+echo $miCoche-&gt;arrancar(); 
+?&gt;
+</pre>
+</div>
+</div>
+</div>
+<div id="outline-container-org1d2a4fe" class="outline-2">
+<h2 id="org1d2a4fe"><span class="section-number-2">6.</span> El uso de $this-&gt;</h2>
+<div class="outline-text-2" id="text-6">
+<p>
+Dentro de una clase, verás muy seguido $this-&gt;. Esto se usa para que el
+objeto se refiera a sí mismo.
+</p>
+<div class="org-src-container">
+<pre class="src src-php">  public function set_color($nuevo_color) {
+    // "De este objeto ($this), cambia la propiedad color"
+    $this-&gt;color = $nuevo_color;
+}
+</pre>
+</div>
+</div>
+</div>
+<div id="outline-container-org2a16cf8" class="outline-2">
+<h2 id="org2a16cf8"><span class="section-number-2">7.</span> Ejemplo completo</h2>
+<div class="outline-text-2" id="text-7">
+<p>
+Puedes probar en línea el siguiente ejemplo, necesitas borrar el código de la
+página y sustituirlo por el siguiente:
+</p>
+
+<p>
+<a href="https://www.w3schools.com/php/phptryit.asp?filename=tryphp_constructor">https://www.w3schools.com/php/phptryit.asp?filename=tryphp_constructor</a>
+</p>
+<div class="org-src-container">
+<pre class="src src-html">&lt;<span style="color: #a020f0;">!DOCTYPE</span> html&gt;
+&lt;<span style="color: #0000ff;">html</span>&gt;
+&lt;<span style="color: #0000ff;">body</span>&gt;
+
+&lt;<span style="color: #a020f0;">?php</span>
+class Coche {
+   public $color;
+   public $marca;
+  // M&#233;todo contructor
+  function __construct($marca, $color) {
+        $this-&gt;marca = $marca;
+    $this-&gt;color = $color;
+  }
+
+    public function arrancar() {
+        return "El coche ha arrancado.";
+    }
+    public function ver_detalles(){
+    echo "La marca del coche es: " . $this-&gt;marca . "&lt;<span style="color: #0000ff;">br</span>&gt;";
+    echo "El color del coche es: " . $this-&gt;color . "&lt;<span style="color: #0000ff;">br</span>&gt;";
+    }
+}
+
+$miCoche = new Coche("Ford","Rojo");
+
+// Usando -&gt; para llamar a un m&#233;todo
+echo $miCoche-&gt;ver_detalles();
+echo "&lt;<span style="color: #0000ff;">hr</span>&gt;";
+
+// Usando -&gt; para leer una propiedad
+echo "El color del coche es:" . $miCoche-&gt;color ."&lt;<span style="color: #0000ff;">br</span>&gt;";
+$miCoche-&gt;color = "Azul";
+echo "El color del coche es:" . $miCoche-&gt;color ."&lt;<span style="color: #0000ff;">br</span>&gt;";
+
+echo "&lt;<span style="color: #0000ff;">hr</span>&gt;";
+// Usando -&gt; para llamar a un m&#233;todo
+echo $miCoche-&gt;arrancar();
+?&gt;
+
+&lt;/<span style="color: #0000ff;">body</span>&gt;
+&lt;/<span style="color: #0000ff;">html</span>&gt;
+
+</pre>
+</div>
+</div>
+</div>
+</div>
+<div id="postamble" class="status">
+<p class="author">Author: jreynoso</p>
+<p class="date">Created: 2026-04-07 mar 09:16</p>
+<p class="validation"><a href="https://validator.w3.org/check?uri=referer">Validate</a></p>
+</div>
+</body>
+</html>

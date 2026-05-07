@@ -1,0 +1,76 @@
+#+Title: Clonar repositorio en github
+
+Para clonar el respositorio necesitas entrar a la siguiente
+URL: https://github.com/juan-reynoso/jreynoso
+después de haber entrado dar clic en el botón verde en el cual dice code y
+vamos a copiar la dirección
+
+
+  #+ATTR_HTML: :width 1080px
+  [[./github-jreynoso.png]]
+
+después en nuestra laptop o equipo vamos a ejecutar lo siguiente:
+
+#+begin_src bash
+jreynoso@lattice:~$ git clone https://github.com/juan-reynoso/jreynoso.git
+Clonando en 'jreynoso'...
+remote: Enumerating objects: 66, done.
+remote: Counting objects: 100% (66/66), done.
+remote: Compressing objects: 100% (50/50), done.
+remote: Total 66 (delta 25), reused 56 (delta 15), pack-reused 0 (from 0)
+Recibiendo objetos: 100% (66/66), 2.05 MiB | 1.56 MiB/s, listo.
+Resolviendo deltas: 100% (25/25), listo.
+
+#+end_src
+
+ahora podemos renombrar el directorio de ls siguiente manera:
+#+begin_src bash
+  jreynoso@lattice:~$ mv jreynoso meztli
+#+end_src
+donde meztli es el nombre de la nueva carpeta
+luego nos pasamos al directorio y borramos la carpeta .git de la siguiente manera:
+#+begin_src bash
+  jreynoso@lattice:~$ cd meztli
+  jreynoso@lattice:~/meztli$ rm -rf .git
+#+end_src
+Listo hasta aquí tenemos únicamente el código sin el seguimiento de git.
+Ahora para llevar nuestro seguimiento será necesario realizar lo siguiente
+en orden
+#+begin_src bash
+  jreynoso@lattice:~/meztli$ git init
+  jreynoso@lattice:~/meztli$ git add .
+  jreynoso@lattice:~/meztli$ git commit -a -m "Versión inicial"
+
+#+end_src
+
+Ahora para poder crear el repositorio en github vamos a abrir la siguiente
+URL: https://github.com/ y vamos a dar clic en el botón verde donde dice
+New
+
+ #+ATTR_HTML: :width 1080px
+  [[./github-nuevo.png]]
+
+Le damos el nuevo nombre a nuestro repositorio por ejemplo: meztli
+recuerda que este nombre es de ejemplo sustituye por el de tu preferencia
+
+ #+ATTR_HTML: :width 1080px
+  [[./github-nuevo-nombre.png]]
+
+ Para finalizar la creacion de repositorio dale clic en el botón verde que se encuentra
+ en la parte inferior derecha que dice Create repository
+
+ Finalmente nos presentara la siguiente pantalla:
+
+  #+ATTR_HTML: :width 1080px
+  [[./github-repo-creado.png]]
+
+  Ahora vamos a ejecutar las instrucciones de en nuestra consola de la
+  laptop o computadora
+  
+  …or push an existing repository from the command line
+  
+  - git remote add origin https://github.com/juan-reynoso/meztli.git
+  - git branch -M main
+  - git push -u origin main
+
+Y listo     
